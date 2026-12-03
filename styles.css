@@ -2337,3 +2337,8 @@ button:focus-visible {
 .agent-card p { margin: 0; }
 .agent-type { align-self: flex-start; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--color-accent); border: 1px solid currentColor; border-radius: 999px; padding: 0.15rem 0.6rem; }
 .agent-stack { margin-top: auto !important; padding-top: 0.5rem; font-size: 0.85rem; color: var(--color-ink-muted); }
+
+/* Claude Code projects */
+.agent-q { font-family: var(--font-heading); font-style: italic; color: var(--color-navy); }
+.agent-label { margin: var(--space-1) 0 0 !important; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--color-ink-muted); }
+.agent-card .pill-list { margin: 0; }

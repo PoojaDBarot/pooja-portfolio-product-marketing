@@ -181,3 +181,16 @@ if (subnavLinks.length && "IntersectionObserver" in window) {
     if (section) subnavObserver.observe(section);
   });
 }
+
+// Someday board: open the full board in a dialog
+(() => {
+  const dialog = document.getElementById("somedayDialog");
+  if (!dialog || typeof dialog.showModal !== "function") return;
+  document.querySelectorAll("[data-someday-open]").forEach((button) => {
+    button.addEventListener("click", () => dialog.showModal());
+  });
+  dialog.querySelector("[data-someday-close]").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+})();

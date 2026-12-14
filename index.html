@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Space+Grotesk:wght@500;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=63" />
+  <link rel="stylesheet" href="styles.css?v=69" />
 </head>
 <body class="is-home">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -275,6 +275,40 @@
       </div>
     </section>
 
+    <section class="someday" id="someday" aria-labelledby="someday-title">
+      <div class="someday-grid">
+        <div class="someday-copy">
+          <p class="kicker reveal"><span class="kicker-label">Beyond the resume</span></p>
+          <h2 id="someday-title" class="reveal">Someday,<br /><em>on the wall.</em></h2>
+          <p class="someday-lede reveal">Every December I look forward to a fresh start. And every year I&rsquo;ve made a vision board, most of what I pinned has come true, knowingly or not.</p>
+          <p class="someday-story reveal">So I built one anyone can make: <strong>no sign-up, no personal details.</strong> Pick the pictures, add your words, keep it. This is mine for 2027.</p>
+          <div class="someday-actions reveal">
+            <a class="someday-open" href="https://someday-board.vercel.app/?utm_source=portfolio" target="_blank" rel="noopener noreferrer">Try it: make your own <span aria-hidden="true">&rarr;</span></a>
+            <button class="someday-peek" type="button" data-someday-open>Peek at mine</button>
+          </div>
+          <p class="someday-hint reveal" aria-hidden="true">Free, and nothing to sign up for</p>
+        </div>
+        <ul class="someday-cards">
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Eiffel Tower framed by Paris streets"><img src="assets/someday/eiffel.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Card: Create with purpose"><img src="assets/someday/create.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Hands shaping clay on a pottery wheel"><img src="assets/someday/pottery.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Card: See the world"><img src="assets/someday/world.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: A sunlit bookshelf"><img src="assets/someday/books.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Card: A new job I love"><img src="assets/someday/job.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: New York skyline at sunset"><img src="assets/someday/nyc.webp" alt="" loading="lazy" /></button></li>
+          <li class="reveal"><button class="someday-card" type="button" data-someday-open aria-label="Open my 2027 someday board: Hat, sunglasses and travel photos"><img src="assets/someday/hat.webp" alt="" loading="lazy" /></button></li>
+        </ul>
+      </div>
+      <dialog class="someday-dialog" id="somedayDialog" aria-label="My 2027 someday board">
+        <button class="someday-close" type="button" data-someday-close aria-label="Close the board">&times;</button>
+        <img src="assets/someday-board.webp" width="1400" height="1495" alt="My 2027 vision board: a collage of travel photos, books, pottery and cards reading Create with purpose, See the world, Financial freedom, Read widely and A new job I love." loading="lazy" />
+        <div class="someday-dialog-foot">
+          <p>Mine: Paris and Rome, clay on my hands, and one card that says <em>A new job I love</em>.</p>
+          <a href="https://someday-board.vercel.app/?utm_source=portfolio" target="_blank" rel="noopener noreferrer">Try it: make your own &rarr;</a>
+        </div>
+      </dialog>
+    </section>
+
     <section class="section next-section">
       <div class="container">
         <p class="kicker reveal">
@@ -369,6 +403,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>

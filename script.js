@@ -194,3 +194,20 @@ if (subnavLinks.length && "IntersectionObserver" in window) {
     if (event.target === dialog) dialog.close();
   });
 })();
+
+// Skills ticker: let anyone pause the scrolling text
+(() => {
+  const ticker = document.querySelector(".skill-ticker");
+  if (!ticker) return;
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "ticker-toggle";
+  toggle.setAttribute("aria-pressed", "false");
+  toggle.textContent = "Pause";
+  toggle.addEventListener("click", () => {
+    const isPaused = ticker.classList.toggle("is-paused");
+    toggle.setAttribute("aria-pressed", String(isPaused));
+    toggle.textContent = isPaused ? "Play" : "Pause";
+  });
+  ticker.appendChild(toggle);
+})();

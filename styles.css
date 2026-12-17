@@ -3613,7 +3613,7 @@ h3 { letter-spacing: -0.005em; }
 .story--europelab { background: #f6f1e7; color: #21507f; font-family: "Libre Baskerville", Georgia, serif; }
 .story--europelab h3, .story--europelab .story-figure { color: #21507f; font-family: inherit; font-weight: 700; }
 .story--europelab .story-figure::after { content: ""; display: block; width: 4.5rem; height: 6px; margin-top: 0.8rem; border-radius: 3px; background: #6a8c3a; }
-.story--europelab .story-tag { color: #6a8c3a; font-weight: 700; }
+.story--europelab .story-tag { color: #4d6b26; font-weight: 700; }
 .story--europelab .story-text { color: #4a5f73; }
 .story--europelab .story-cta { background: #21507f; color: #fff; }
 
@@ -3750,13 +3750,13 @@ h3 { letter-spacing: -0.005em; }
 .someday { --cork: #b1916b; --cork-ink: #2b1a0e; position: relative; overflow: hidden; background: var(--cork); color: var(--cork-ink); padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .someday::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 90% at 20% 0%, rgba(255, 240, 215, 0.35), transparent 60%), radial-gradient(90% 80% at 100% 100%, rgba(60, 30, 5, 0.22), transparent 60%); pointer-events: none; }
 .someday-grid { position: relative; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; width: min(1180px, 100% - 3rem); margin-inline: auto; }
-.someday .kicker-label { color: var(--cork-ink); opacity: 0.75; }
+.someday .kicker-label { color: var(--cork-ink); }
 .someday h2 { margin: 0.4rem 0 1rem; font-family: var(--font-heading); font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 0.98; letter-spacing: -0.03em; color: var(--cork-ink); }
 .someday h2 em { font-style: italic; }
 .someday-lede { max-width: 34ch; margin: 0 0 1rem; font-size: 1.15rem; line-height: 1.55; color: rgba(43, 26, 14, 0.88); }
 .someday-open { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.95rem 1.5rem; border: 0; border-radius: 999px; background: var(--cork-ink); color: #fbefd9; font: inherit; font-weight: 600; cursor: pointer; transition: transform 0.25s ease, box-shadow 0.25s ease; box-shadow: 0 10px 26px rgba(43, 26, 14, 0.3); }
 .someday-open:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(43, 26, 14, 0.38); }
-.someday-open:focus-visible, .someday-card:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.someday-open:focus-visible, .someday-card:focus-visible { outline: 3px solid var(--cork-ink); outline-offset: 4px; }
 .someday-hint { margin: 1rem 0 0; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; }
 .someday-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(0.7rem, 1.6vw, 1.2rem); list-style: none; margin: 0; padding: 0; align-items: start; }
 .someday-cards li { position: relative; }
@@ -3794,4 +3794,14 @@ h3 { letter-spacing: -0.005em; }
 .someday-open { text-decoration: none; }
 .someday-peek { padding: 0.9rem 0.4rem; border: 0; background: none; color: var(--cork-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
 .someday-peek:hover { text-decoration-thickness: 2px; }
-.someday-peek:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.someday-peek:focus-visible { outline: 3px solid var(--cork-ink); outline-offset: 3px; }
+
+/* Accessibility fixes: touch targets and a pause control for the skills ticker */
+.nav-brand { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.proof-link { min-height: 2.75rem; align-items: center; }
+.skill-ticker { position: relative; }
+.ticker-toggle { position: absolute; z-index: 2; top: 50%; right: 1rem; transform: translateY(-50%); min-height: 2.25rem; padding: 0.35rem 1rem; border: 2px solid #fff; border-radius: 999px; background: var(--color-accent-dark, #5c0612); color: #fff; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.ticker-toggle:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.skill-ticker.is-paused .skill-ticker-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .ticker-toggle { display: none; } }
+.subnav a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; }
